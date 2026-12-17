@@ -37,3 +37,6 @@ Temsili fotoğraflar: Unsplash (https://unsplash.com/license). Fotoğraf bağlan
 - https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=640&q=80
 - https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=640&q=80
 - https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=640&q=80
+
+## V5
+16 ürün, dört kategori, vejetaryen filtresi, sepet özeti, rezervasyon onayı ve iptal, mobil gezinme eklendi. Görseller temsili ve bazıları tekrar kullanılır. Kod AI desteğiyle güncellendi; öğrenci incelemesi ve tarayıcı testleri gereklidir.

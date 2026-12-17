@@ -1,1 +1,1 @@
-// Ana sayfa ortak tema kodunu kullanır.
+const acilis=9,kapanis=22;let saat=new Date().getHours();let rozet=document.getElementById('rozet');rozet.textContent=saat>=acilis&&saat<kapanis?'Şu an açığız':`Şu an kapalıyız · 0${acilis}.00’de açılıyoruz`;let son=-1;function oner(){let i;do{i=Math.floor(Math.random()*urunler.length);}while(i===son);son=i;document.getElementById('oneri').textContent=urunler[i][0]+' · '+aciklamalar[i]+' · '+urunler[i][1]+' TL';}document.getElementById('baska').onclick=oner;oner();
