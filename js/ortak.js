@@ -1,0 +1,2 @@
+if(oku('tema','acik')==='koyu') document.body.classList.add('koyu');
+document.getElementById('tema').onclick=function(){document.body.classList.toggle('koyu');kaydet('tema',document.body.classList.contains('koyu')?'koyu':'acik');};

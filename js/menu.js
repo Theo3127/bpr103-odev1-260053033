@@ -1,0 +1,1 @@
+document.getElementById('ara').oninput=menuGoster;document.getElementById('kategori').onchange=menuGoster;document.getElementById('temizle').onclick=function(){sepet={};kaydet('kilicSepet',sepet);sepetGoster();};menuGoster();sepetGoster();

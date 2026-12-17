@@ -1,0 +1,3 @@
+let sepet=oku('kilicSepet',{});if(!sepet || typeof sepet!=='object'||Array.isArray(sepet)) sepet={};
+function adetDegistir(i,fark){sepet[i]=Math.max(0,Math.min(10,(Number(sepet[i])||0)+fark));if(!sepet[i])delete sepet[i];kaydet('kilicSepet',sepet);sepetGoster();}
+function sepetGoster(){let alan=document.getElementById('sepet');alan.replaceChildren();let toplam=0;for(let i in sepet){if(!urunler[i])continue;let satir=document.createElement('p');satir.textContent=urunler[i][0]+' × '+sepet[i]+' ';toplam+=urunler[i][1]*sepet[i];for(let fark of [-1,1]){let b=document.createElement('button');b.textContent=fark===1?'+':'−';b.onclick=()=>adetDegistir(i,fark);satir.append(b);}alan.append(satir);}document.getElementById('toplam').textContent='Toplam: '+toplam+' TL';}

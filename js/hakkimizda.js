@@ -1,0 +1,1 @@
+// Hakkımızda sayfası ortak tema kodunu kullanır.

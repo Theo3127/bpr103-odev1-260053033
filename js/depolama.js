@@ -1,0 +1,2 @@
+function oku(anahtar, varsayilan){try {return JSON.parse(localStorage.getItem(anahtar)) ?? varsayilan;} catch(hata){console.warn(hata);return varsayilan;}}
+function kaydet(anahtar,deger){localStorage.setItem(anahtar,JSON.stringify(deger));}

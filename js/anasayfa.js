@@ -1,0 +1,1 @@
+// Ana sayfa ortak tema kodunu kullanır.

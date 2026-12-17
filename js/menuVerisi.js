@@ -1,0 +1,1 @@
+const urunler=[['Çay',30,'İçecek'],['Türk kahvesi',75,'İçecek'],['Limonata',90,'İçecek'],['Soğuk kahve',110,'İçecek'],['Tost',120,'Yemek'],['Burger',230,'Yemek'],['Pizza',250,'Yemek'],['Salata',150,'Yemek'],['Sufle',140,'Tatlı'],['Dondurma',80,'Tatlı'],['Kek',95,'Tatlı'],['Waffle',170,'Tatlı']];
