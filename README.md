@@ -40,3 +40,22 @@ Temsili fotoğraflar: Unsplash (https://unsplash.com/license). Fotoğraf bağlan
 
 ## V5
 16 ürün, dört kategori, vejetaryen filtresi, sepet özeti, rezervasyon onayı ve iptal, mobil gezinme eklendi. Görseller temsili ve bazıları tekrar kullanılır. Kod AI desteğiyle güncellendi; öğrenci incelemesi ve tarayıcı testleri gereklidir.
+
+
+## Son gelistirmeler
+
+- Her sayfa icin ozel baslik ve SEO aciklamasi.
+- Form alanlarinda klavye erisilebilirligi.
+- Azaltilmis hareket tercihi destegi.
+- Gorsellerde asenkron cozumleme.
+- Mobil cihazlarda dokunmatik kullanim iyilestirmeleri.
+
+## Manuel test rehberi
+
+- Sayfalar arasindaki gecisleri kontrol edin.
+- Menu arama ve kategori filtrelerini deneyin.
+- Vejetaryen urun filtresini kontrol edin.
+- Sepete urun ekleme ve silme islemlerini deneyin.
+- Rezervasyon formunu kontrol edin.
+- Acik ve koyu tema gecislerini deneyin.
+- Mobil gorunumu ve klavye kullanimini test edin.
