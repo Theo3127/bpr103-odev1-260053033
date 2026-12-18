@@ -22,3 +22,15 @@ textarea:focus-visible {
         scroll-behavior: auto !important;
     }
 }
+
+
+/* Touch screen usability */
+@media (pointer: coarse) {
+    input, select, textarea {
+        font-size: max(16px, 1em);
+    }
+
+    button, .buton {
+        min-height: 44px;
+    }
+}
